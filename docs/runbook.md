@@ -4,7 +4,7 @@ How to start, check and stop the whole chain from a cold state. Each step names 
 
 ## Prerequisites
 
-TIA Portal V18 with the project, S7-PLCSIM V18 SP2, WinCC Runtime Professional V18, Python 3.13 with the packages of `docs/python_environment.txt`. One-time Python setup:
+TIA Portal V18 with the project archive from the [v1.0.0 release](https://github.com/HoraEmbedded/smart-pumping-station/releases/tag/v1.0.0), S7-PLCSIM V18 SP2, WinCC Runtime Professional V18, Python 3.13 with the packages of `docs/python_environment.txt`. One-time Python setup:
 
     python -m venv .venv
     .\.venv\Scripts\Activate.ps1

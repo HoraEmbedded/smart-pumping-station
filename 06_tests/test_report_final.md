@@ -2,7 +2,7 @@
 
 ## Scope
 
-Final test campaign on the frozen build of the Smart Pumping Station, before the v1.0.0 release. Requirements REQ-001 to REQ-056, tests T01 to T69. The campaign covers the PLC logic, the HMI, the data path, the reliability indicators, the anomaly rules, the emergency stop request added at the end of the project, and five end-to-end acceptance scenarios.
+Final test campaign on the frozen build of the Smart Pumping Station, before the v1.0.0 release. The published traceability matrix contains 48 requirements. The campaign covers tests T01 to T69. The campaign covers the PLC logic, the HMI, the data path, the reliability indicators, the anomaly rules, the emergency stop request added at the end of the project, and five end-to-end acceptance scenarios.
 
 ## Environment
 
@@ -27,7 +27,7 @@ Final test campaign on the frozen build of the Smart Pumping Station, before the
 | Acceptance | 5 | 5 | 0 | 0 |
 | **All** | **69** | **69** | **0** | **0** |
 
-**Requirements verified: 56 of 56.**
+**Requirements verified: 48 of 48.**
 
 ### Acceptance scenarios
 
@@ -77,7 +77,7 @@ Per DEC-073, a shared block (`DB_HMI`, `FC_Interlocks`) triggers the full level 
 | Exit criterion | Status |
 | --- | --- |
 | Every test passed on the frozen build | Met (69 of 69) |
-| Every Must requirement verified | Met (56 of 56) |
+| Every listed requirement verified | Met (48 of 48) |
 | No open critical or major defect | Met (none) |
 | Minor defects listed in the defect log | Met |
 | Cold start, archive restore, clean clone | Met (T28, T66, T67) |
