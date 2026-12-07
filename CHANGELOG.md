@@ -129,6 +129,10 @@ All notable changes are documented here. Format inspired by Keep a Changelog.
 - Unit tests on constructed values, analysis of false positives and blind spots
 - V5 test report
 
+## [0.14.0] - 2026-10-20
+
+- Recorded the final test campaign through T67, including five end-to-end acceptance scenarios and the TIA project restore.
+
 ## [1.0.0] - 2026-10-23
 
 ### Added
